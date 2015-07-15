@@ -1,6 +1,6 @@
 ```shell
-$ rails new redly -d postgresql
-$ cd redly
+$ rails new bluit -d postgresql
+$ cd bluit
 $ atom Gemfile
 ```
 
