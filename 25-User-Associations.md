@@ -15,7 +15,7 @@ class AddUserRefToPosts < ActiveRecord::Migration
 end
 ```
 
-The generator automatically adds a foreign key contraint as well, ensuring referential integrity at the database level.
+The generator automatically adds a foreign key constraint as well, enforcing referential integrity at the database level.
 
 Migrate the database.
 
