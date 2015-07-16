@@ -22,7 +22,7 @@ In other words, our `post_type` column will store integer values. In our `Post` 
 Go to the shell—not the Rails console— and generate a new migration. When adding a column to an existing table, I use the naming convention _add_column_name_to_table_name_. In this case, we'll name the migration `add_post_type_to_posts`.
 
 ```shell
-$ bin/rails rails generate migration add_post_type_to_posts
+$ bin/rails generate migration add_post_type_to_posts
       invoke  active_record
       create    db/migrate/20141103231948_add_post_type_to_posts.rb
 ```
@@ -42,7 +42,7 @@ We're adding to the `posts` table; we're adding a column named `post_type`; that
 Go ahead and migrate the database now.
 
 ```shell
-$ bin/rails rake db:migrate
+$ bin/rake db:migrate
 == 20141103231948 AddPostTypeToPosts: migrating ===============================
 -- add_column(:posts, :post_type, :integer, {:default=>0})
    -> 0.0443s
@@ -54,7 +54,7 @@ Among our existing `Post` records, we likely have a mix of links and text posts.
 Let's rollback our database.
 
 ```shell
-$ bin/rails rake db:rollback
+$ bin/rake db:rollback
 == 20141103231948 AddPostTypeToPosts: reverting ===============================
 -- remove_column(:posts, :post_type, :integer, {:default=>0})
    -> 0.0083s
@@ -90,13 +90,13 @@ To get the same behavior as before, but using the `up` and `down` methods, we de
 Before we start messing with data, let's migrate and rollback again to make sure we didn't break anything. It should behave exactly as it did when we used `change`.
 
 ```shell
-$ bin/rails rake db:migrate
+$ bin/rake db:migrate
 == 20141103231948 AddPostTypeToPosts: migrating ===============================
 -- add_column(:posts, :post_type, :integer, {:default=>0})
    -> 0.0144s
 == 20141103231948 AddPostTypeToPosts: migrated (0.0145s) ======================
 
-$ bin/rails rake db:rollback
+$ bin/rake db:rollback
 == 20141103231948 AddPostTypeToPosts: reverting ===============================
 -- remove_column(:posts, :post_type)
    -> 0.0007s
@@ -143,7 +143,7 @@ end
 Now try migrating again.
 
 ```shell
-$ bin/rails rake db:migrate
+$ bin/rake db:migrate
 == 20141103231948 AddPostTypeToPosts: migrating ===============================
 -- add_column(:posts, :post_type, :integer, {:default=>0})
    -> 0.0121s

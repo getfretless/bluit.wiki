@@ -141,7 +141,7 @@ bluit_development=# \q
 and rollback the migration.
 
 ```shell
-$ bin/rails rake db:rollback
+$ bin/rake db:rollback
 == 20141028190724 CreatePosts: reverting ======================================
 -- drop_table(:posts)
    -> 0.0017s
@@ -164,7 +164,7 @@ If you'd like to allow _titles_ to be longer or shorter than 255 characters, you
 Now let's run the migration again.
 
 ```shell
-bin/rails rake db:migrate
+bin/rake db:migrate
 == 20141028190724 CreatePosts: migrating ======================================
 -- create_table(:posts)
    -> 0.0050s
@@ -358,7 +358,7 @@ The time shows up in UTC format, so it reads something like `submitted at 2014-1
 
 Rails includes a helper called `time_ago_in_words`. We can pass any `Time` object—such as `post.created_at`—and it will return a string describing how long ago it was. Let's try it out in the console.
 
-If you already have the console running, go ahead and quit (type `exit`) and start it back up with `bin/rails rails console`. We've made some changes to our bundle since we last started it up.
+If you already have the console running, go ahead and quit (type `exit`) and start it back up with `bin/rails console`. We've made some changes to our bundle since we last started it up.
 
 ```ruby
 [1] pry(main)> time_ago_in_words Time.now
