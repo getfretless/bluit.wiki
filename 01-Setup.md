@@ -7,8 +7,8 @@ $ atom Gemfile
 Add ruby to the `Gemfile` and check the Rails version.
 
 ```ruby
-ruby '2.2.2'
-gem 'rails', '4.2.3'
+ruby '2.2.3'
+gem 'rails', '4.2.4'
 ```
 
 ```shell
@@ -19,7 +19,7 @@ $ atom .ruby-version
 Add version number to file
 
 ```
-2.2.2
+2.2.3
 ```
 
 You need to re-navigate to the current directory in order for RVM to use the Ruby specified in `.ruby-version`.
